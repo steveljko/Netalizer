@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wifi_scan">Scan</string>
+    <string name="wifi_scan_wait">Scan (available in %1$d s)</string>
+    <string name="wifi_tab_networks">Networks</string>
+    <string name="wifi_tab_channels">Channels</string>
+    <string name="wifi_tab_signal">Signal</string>
+    <string name="wifi_last_scan">Last scan %1$s</string>
+    <string name="wifi_last_scan_never">No scan results yet</string>
+    <string name="wifi_seconds_ago">%1$d s ago</string>
+    <string name="wifi_minutes_ago">%1$d min ago</string>
+    <string name="wifi_scans_left">%1$d of 4 scans left</string>
+    <string name="wifi_next_scan">next scan in %1$d s</string>
+    <string name="wifi_throttled">Android allows 4 scans every 2 minutes. Next scan in %1$d s.</string>
+    <string name="wifi_scan_failed">The scan was refused by the system. Showing the latest cached results.</string>
+    <string name="wifi_network_count">%1$d networks</string>
+    <string name="wifi_hidden">Hidden network</string>
+    <string name="wifi_connected">Connected</string>
+    <string name="wifi_wps">WPS</string>
+    <string name="wifi_randomized">Randomized BSSID</string>
+    <string name="wifi_channel_line">Ch %1$s · %2$s · %3$d MHz</string>
+    <string name="wifi_item_desc">%1$s, %2$d dBm, %3$d percent, channel %4$s, %5$s, %6$s</string>
+    <string name="wifi_sort">Sort</string>
+    <string name="wifi_sort_signal">Signal</string>
+    <string name="wifi_sort_name">Name</string>
+    <string name="wifi_sort_channel">Channel</string>
+    <string name="wifi_band_all">All bands</string>
+    <string name="wifi_empty_band">No networks on this band</string>
+    <string name="wifi_empty_title">No networks found</string>
+    <string name="wifi_empty_body">Press Scan to look for nearby networks.</string>
+    <string name="wifi_channel_graph_desc">Channel graph for %1$s: %2$d networks</string>
+    <string name="wifi_live_signal">Connected network, live</string>
+    <string name="wifi_live_signal_desc">Signal of the connected network over the last two minutes. Current %1$s.</string>
+    <string name="wifi_scan_signal">Nearby networks, per scan</string>
+    <string name="wifi_scan_signal_desc">Signal of the %1$d strongest networks across recent scans</string>
+    <string name="wifi_not_connected">Not connected to Wi-Fi</string>
+    <string name="wifi_ip">IP address</string>
+    <string name="wifi_report_label">Wi-Fi networks</string>
+
+    <!-- Preconditions -->
+    <string name="wifi_perm_title">Allow Wi-Fi scanning</string>
+    <string name="wifi_perm_body">To list nearby networks, Android requires these permissions:</string>
+    <string name="wifi_perm_nearby">Nearby devices: needed on Android 13+ to scan for Wi-Fi networks.</string>
+    <string name="wifi_perm_location">Precise location: Android treats Wi-Fi scan results as location data, so it requires this permission to show them, even though Netalizer never uses or stores your location.</string>
+    <string name="wifi_perm_continue">Continue</string>
+    <string name="wifi_perm_denied">Netalizer can\'t scan without these permissions. You can grant them in system settings.</string>
+    <string name="wifi_off_title">Wi-Fi is off</string>
+    <string name="wifi_off_body">Turn on Wi-Fi to scan for nearby networks.</string>
+    <string name="wifi_turn_on">Turn on Wi-Fi</string>
+    <string name="wifi_location_off_title">Location is off</string>
+    <string name="wifi_location_off_body">Android only returns Wi-Fi scan results while Location is turned on. Netalizer doesn\'t use your location.</string>
+    <string name="wifi_turn_on_location">Turn on Location</string>
+    <string name="wifi_unsupported_title">No Wi-Fi hardware</string>
+    <string name="wifi_unsupported_body">This device doesn\'t have Wi-Fi.</string>
+    <string name="error_local_network">Android needs your permission for Netalizer to reach devices on your local network</string>
+    <string name="action_allow">Allow</string>
+</resources>

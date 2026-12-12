@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 108dp adaptive-icon layer; artwork stays inside the 66dp safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Lens ring -->
+    <path
+        android:pathData="M32,50 A18,18 0 1,1 68,50 A18,18 0 1,1 32,50"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="5"
+        android:fillColor="#00000000" />
+    <!-- Lens handle -->
+    <path
+        android:pathData="M63.5,63.5 L74,74"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="7"
+        android:strokeLineCap="round" />
+    <!-- Signal arcs -->
+    <path
+        android:pathData="M41.51,48.51 A12,12 0 0,1 58.49,48.51"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M45.05,52.05 A7,7 0 0,1 54.95,52.05"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M47,57 A3,3 0 1,1 53,57 A3,3 0 1,1 47,57"
+        android:fillColor="#FFFFFFFF" />
+</vector>

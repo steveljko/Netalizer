@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="speed_idle">Ready</string>
+    <string name="speed_phase_latency">Measuring latency</string>
+    <string name="speed_phase_download">Download</string>
+    <string name="speed_phase_upload">Upload</string>
+    <string name="speed_done">Done</string>
+    <string name="speed_unit">Mbps</string>
+    <string name="speed_download">Download</string>
+    <string name="speed_upload">Upload</string>
+    <string name="speed_ping">Ping</string>
+    <string name="speed_jitter">Jitter</string>
+    <string name="speed_value_mbps">%1$s Mbps</string>
+    <string name="speed_server">Server: Cloudflare %1$s</string>
+    <string name="speed_server_unknown">Server: Cloudflare (nearest)</string>
+    <string name="speed_data_used">Data used: %1$d MB</string>
+    <string name="speed_metered_warning">You\'re on a metered connection. A test can use up to about 500 MB on a fast link.</string>
+    <string name="speed_gauge_desc">%1$s, %2$s megabits per second</string>
+    <string name="speed_history">Past results</string>
+    <string name="speed_history_empty">Results of your tests appear here.</string>
+    <string name="speed_clear">Clear</string>
+    <string name="speed_delete_desc">Delete result from %1$s</string>
+    <string name="speed_item_desc">%1$s, download %2$s, upload %3$s megabits per second, ping %4$s milliseconds</string>
+
+    <!-- History -->
+    <string name="history_clear_confirm_title">Clear all history?</string>
+    <string name="history_clear_confirm_body">This deletes every saved result, speed test and recent host. It can\'t be undone.</string>
+    <string name="history_open">Open in %1$s</string>
+    <string name="history_filter_all">All</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="state_expanded">Expanded</string>
+    <string name="state_collapsed">Collapsed</string>
+</resources>

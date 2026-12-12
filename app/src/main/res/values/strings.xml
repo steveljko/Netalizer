@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Netalizer</string>
+
+    <!-- Top-level destinations -->
+    <string name="nav_wifi">Wi-Fi</string>
+    <string name="nav_devices">Devices</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_info">Info</string>
+
+    <!-- Common actions -->
+    <string name="action_settings">Settings</string>
+    <string name="action_back">Navigate up</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_share">Share</string>
+    <string name="action_retry">Retry</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+    <string name="share_chooser_title">Share result</string>
+    <string name="host_actions_hint">Long-press for actions</string>
+
+    <!-- Tools -->
+    <string name="tool_ping">Ping</string>
+    <string name="tool_ping_desc">Latency, jitter and packet loss</string>
+    <string name="tool_traceroute">Traceroute</string>
+    <string name="tool_traceroute_desc">Every hop on the way to a host</string>
+    <string name="tool_port_scan">Port scan</string>
+    <string name="tool_port_scan_desc">Find open TCP ports</string>
+    <string name="tool_dns">DNS lookup</string>
+    <string name="tool_dns_desc">Query any record type and resolver</string>
+    <string name="tool_whois">Whois</string>
+    <string name="tool_whois_desc">RDAP and whois for domains, IPs and ASNs</string>
+    <string name="tool_speed_test">Speed test</string>
+    <string name="tool_speed_test_desc">Download, upload and latency</string>
+
+    <!-- Placeholders (replaced as each phase lands) -->
+
+    <!-- Settings -->
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_system">System default</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_dynamic_color">Dynamic color</string>
+    <string name="settings_dynamic_color_summary">Use colors from your wallpaper</string>
+    <string name="settings_dynamic_color_unsupported">Requires Android 12 or newer</string>
+    <string name="settings_section_ping">Ping</string>
+    <string name="settings_ping_count">Default ping count</string>
+    <string name="settings_ping_timeout">Default timeout</string>
+    <string name="settings_section_port_scan">Port scan</string>
+    <string name="settings_port_concurrency">Concurrent connections</string>
+    <string name="settings_port_concurrency_summary">Higher is faster but may trigger rate limits or drop results on weak networks</string>
+    <string name="settings_section_about">About</string>
+    <string name="settings_privacy">No ads, no analytics, no tracking. Nothing leaves your device unless you start a tool that needs the network.</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="unit_seconds">%1$d s</string>
+    <plurals name="ping_count_value">
+        <item quantity="one">%d packet</item>
+        <item quantity="other">%d packets</item>
+    </plurals>
+    <!-- Errors -->
+    <string name="error_no_network">No network connection</string>
+    <string name="error_unknown_host">Host not found</string>
+    <string name="error_unreachable">Host unreachable</string>
+    <string name="error_timeout">Timed out</string>
+    <string name="error_permission_denied">Permission denied</string>
+    <string name="error_refused">Connection refused</string>
+    <string name="error_server">The server returned an error</string>
+    <string name="error_unknown">Something went wrong</string>
+
+    <!-- Input validation -->
+    <string name="host_label">Host or IP address</string>
+    <string name="host_placeholder">example.com or 1.1.1.1</string>
+    <string name="host_error_empty">Enter a host name or IP address</string>
+    <string name="host_error_invalid_ip">Not a valid IP address</string>
+    <string name="host_error_chars">Contains characters a host name can\'t have</string>
+    <string name="host_error_too_long">Host name is too long (max 253 characters)</string>
+    <string name="host_error_label">Each part of a host name must be 1–63 characters and can\'t start or end with “-”</string>
+    <string name="number_error_range">Enter a number from %1$d to %2$d</string>
+    <string name="clear_input">Clear</string>
+
+    <!-- Tool controls -->
+    <string name="action_start">Start</string>
+    <string name="action_stop">Stop</string>
+    <string name="options">Options</string>
+    <string name="ip_family">IP version</string>
+    <string name="ip_auto">Auto</string>
+    <string name="ip_v4">IPv4</string>
+    <string name="ip_v6">IPv6</string>
+
+    <!-- Ping -->
+    <string name="ping_count">Count</string>
+    <string name="ping_interval">Interval (s)</string>
+    <string name="ping_timeout">Timeout (s)</string>
+    <string name="ping_size">Packet size (bytes)</string>
+    <string name="ping_method_icmp">ICMP</string>
+    <string name="ping_method_tcp">TCP connect (port %1$d)</string>
+    <string name="stat_sent">Sent</string>
+    <string name="stat_received">Received</string>
+    <string name="stat_loss">Loss</string>
+    <string name="stat_min">Min</string>
+    <string name="stat_avg">Avg</string>
+    <string name="stat_max">Max</string>
+    <string name="stat_jitter">Jitter</string>
+    <string name="ping_reply">seq %1$d · %2$s</string>
+    <string name="ping_lost">seq %1$d · no reply</string>
+    <string name="ping_lost_reason">seq %1$d · %2$s</string>
+    <string name="latency_chart">Latency chart</string>
+    <string name="latency_chart_desc">Latency of the last %1$d replies, from %2$s to %3$s</string>
+    <string name="replies">Replies</string>
+    <string name="ms_value">%1$s ms</string>
+    <string name="percent_value">%1$s%%</string>
+    <string name="empty_ping_title">Measure latency</string>
+
+    <!-- Traceroute -->
+    <string name="trace_max_hops">Max hops</string>
+    <string name="trace_timeout">* * *</string>
+    <string name="trace_pending">Probing…</string>
+    <string name="trace_reached">Reached %1$s in %2$d hops</string>
+    <string name="trace_not_reached">Destination not reached within %1$d hops</string>
+    <string name="trace_rtt_approx">≈%1$s ms</string>
+    <string name="trace_unreachable">Unreachable</string>
+    <string name="trace_hop_desc">Hop %1$d: %2$s</string>
+    <string name="empty_trace_title">Trace the route</string>
+
+    <!-- Info -->
+    <string name="info_connection">Connection</string>
+    <string name="info_transport">Type</string>
+    <string name="info_interface">Interface</string>
+    <string name="info_validated">Internet access</string>
+    <string name="info_metered">Metered</string>
+    <string name="info_bandwidth">Estimated bandwidth</string>
+    <string name="info_bandwidth_value">↓ %1$s · ↑ %2$s</string>
+    <string name="info_addresses">Addresses</string>
+    <string name="info_ipv4">IPv4</string>
+    <string name="info_ipv6">IPv6</string>
+    <string name="info_gateway">Gateway</string>
+    <string name="info_gateway_v6">IPv6 gateway</string>
+    <string name="info_dns">DNS</string>
+    <string name="info_dns_servers">Servers</string>
+    <string name="info_private_dns">Private DNS</string>
+    <string name="info_private_dns_off">Off</string>
+    <string name="info_private_dns_auto">Automatic (active)</string>
+    <string name="info_private_dns_strict">%1$s</string>
+    <string name="info_private_dns_unknown">Not available on this Android version</string>
+    <string name="info_search_domains">Search domains</string>
+    <string name="info_proxy">Proxy</string>
+    <string name="info_mtu">MTU</string>
+    <string name="info_none">None</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="info_wifi">Wi-Fi</string>
+    <string name="info_ssid">Network</string>
+    <string name="info_ssid_hidden">Hidden (grant location access on the Wi-Fi tab)</string>
+    <string name="info_bssid">BSSID</string>
+    <string name="info_signal">Signal</string>
+    <string name="info_link_speed">Link speed</string>
+    <string name="info_link_speed_value">%1$d Mbps</string>
+    <string name="info_link_speed_txrx">%1$d Mbps (↑ %2$d / ↓ %3$d)</string>
+    <string name="info_frequency">Frequency</string>
+    <string name="info_standard">Standard</string>
+    <string name="info_external">Public IP</string>
+    <string name="info_external_lookup">Look up public IP</string>
+    <string name="info_external_none">Not available</string>
+    <string name="info_cellular">Cellular</string>
+    <string name="info_carrier">Carrier</string>
+    <string name="info_sim_carrier">SIM</string>
+    <string name="info_country">Country</string>
+    <string name="info_roaming">Roaming</string>
+    <string name="info_network_type">Network type</string>
+    <string name="info_cell_signal">Signal</string>
+    <string name="info_cell_signal_value">%1$d/4 · %2$d dBm</string>
+    <string name="info_cell_signal_level">%1$d/4</string>
+    <string name="info_cell_optin">Show network type</string>
+    <string name="info_cell_optin_body">Netalizer needs the Phone permission to read the cellular network type (LTE, 5G NR). It is only used for this card.</string>
+    <string name="info_cell_denied">Permission denied. You can grant it in system settings.</string>
+    <string name="open_settings">Open settings</string>
+    <string name="info_offline_title">Not connected</string>
+    <string name="info_offline_body">Connect to Wi-Fi, mobile data or Ethernet to see network details.</string>
+    <string name="transport_wifi">Wi-Fi</string>
+    <string name="transport_cellular">Cellular</string>
+    <string name="transport_ethernet">Ethernet</string>
+    <string name="transport_vpn">VPN</string>
+    <string name="transport_bluetooth">Bluetooth</string>
+    <string name="transport_other">Other</string>
+    <string name="dbm_quality">%1$d dBm · %2$d%%</string>
+    <string name="mhz_value">%1$d MHz</string>
+    <string name="mhz_channel">%1$d MHz · channel %2$d (%3$s)</string>
+    <string name="info_section_copy">Network info</string>
+
+    <!-- History -->
+    <string name="history">History</string>
+    <string name="history_empty_title">No history yet</string>
+    <string name="history_clear">Clear history</string>
+    <string name="history_delete">Delete</string>
+</resources>

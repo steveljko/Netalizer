@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Port scan -->
+    <string name="ports_preset">Ports</string>
+    <string name="ports_common">Common</string>
+    <string name="ports_top100">Top 100</string>
+    <string name="ports_top1000">Top 1000</string>
+    <string name="ports_custom">Custom</string>
+    <string name="ports_custom_label">Ports or ranges</string>
+    <string name="ports_custom_hint">e.g. 22, 80, 8000-8100</string>
+    <string name="ports_error_empty">Enter at least one port</string>
+    <string name="ports_error_nan">“%1$s” is not a port number</string>
+    <string name="ports_error_range">“%1$s” is outside 1–65535</string>
+    <string name="ports_error_bad_range">“%1$s”: the range start is after its end</string>
+    <string name="ports_error_too_many">Too many ports</string>
+    <string name="ports_concurrency">Concurrency</string>
+    <string name="ports_timeout">Timeout (ms)</string>
+    <string name="ports_progress">%1$d of %2$d ports</string>
+    <string name="ports_open">Open</string>
+    <string name="ports_closed">Closed</string>
+    <string name="ports_filtered">Filtered</string>
+    <string name="ports_filter_chip">%1$s (%2$d)</string>
+    <string name="ports_none_open">No open ports found</string>
+    <string name="ports_none_shown">Nothing to show. Choose which states to list above.</string>
+    <string name="ports_item_desc">Port %1$d, %2$s, %3$s</string>
+    <string name="empty_ports_title">Find open ports</string>
+    <string name="ports_elapsed">%1$s s</string>
+
+    <!-- DNS -->
+    <string name="dns_name_label">Domain or IP</string>
+    <string name="dns_type">Record type</string>
+    <string name="dns_resolver">Resolver</string>
+    <string name="dns_resolver_system">System (%1$s)</string>
+    <string name="dns_resolver_system_none">System</string>
+    <string name="dns_resolver_custom">Custom</string>
+    <string name="dns_custom_label">Resolver IP</string>
+    <string name="dns_custom_error">Enter an IPv4 or IPv6 address</string>
+    <string name="dns_lookup">Look up</string>
+    <string name="dns_status">%1$s · %2$d ms · %3$s</string>
+    <string name="dns_answer">Answer</string>
+    <string name="dns_authority">Authority</string>
+    <string name="dns_additional">Additional</string>
+    <string name="dns_no_records">No %1$s records</string>
+    <string name="dns_raw">dig-style output</string>
+    <string name="dns_ttl">TTL %1$s</string>
+    <string name="dns_record_desc">%1$s record, TTL %2$s, %3$s</string>
+    <string name="empty_dns_title">Query DNS</string>
+
+    <!-- Whois -->
+    <string name="whois_query_label">Domain, IP or AS number</string>
+    <string name="whois_query_hint">example.com, 8.8.8.8 or AS13335</string>
+    <string name="whois_lookup">Look up</string>
+    <string name="whois_summary">Summary</string>
+    <string name="whois_source">Source</string>
+    <string name="whois_name">Name</string>
+    <string name="whois_handle">Handle</string>
+    <string name="whois_registrar">Registrar</string>
+    <string name="whois_registrant">Registrant</string>
+    <string name="whois_org">Organization</string>
+    <string name="whois_created">Registered</string>
+    <string name="whois_updated">Updated</string>
+    <string name="whois_expires">Expires</string>
+    <string name="whois_status">Status</string>
+    <string name="whois_nameservers">Name servers</string>
+    <string name="whois_range">Range</string>
+    <string name="whois_cidr">CIDR</string>
+    <string name="whois_country">Country</string>
+    <string name="whois_abuse">Abuse contact</string>
+    <string name="whois_raw">Raw response</string>
+    <string name="whois_show_raw">Show raw response</string>
+    <string name="whois_hide_raw">Hide raw response</string>
+    <string name="whois_invalid">Enter a domain, an IP address or an AS number (e.g. AS13335)</string>
+    <string name="whois_not_found">No registration data found</string>
+    <string name="whois_via_rdap">RDAP · %1$s</string>
+    <string name="whois_via_whois">whois · %1$s (port 43)</string>
+    <string name="empty_whois_title">Who owns it?</string>
+</resources>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="devices_scan">Scan network</string>
+    <string name="devices_scanning">Scanning %1$s · %2$d of %3$d</string>
+    <string name="devices_scanned">%1$s · %2$d devices</string>
+    <string name="devices_truncated">This network is large, so only the /24 around this device is scanned.</string>
+    <string name="devices_search">Search devices</string>
+    <string name="devices_sort_by">Sort by</string>
+    <string name="devices_search_clear">Clear search</string>
+    <string name="devices_sort_ip">IP address</string>
+    <string name="devices_sort_name">Name</string>
+    <string name="devices_sort_response">Response time</string>
+    <string name="devices_this_device">This device</string>
+    <string name="devices_gateway">Gateway</string>
+    <string name="devices_unnamed">Unnamed device</string>
+    <string name="devices_item_desc">%1$s, %2$s</string>
+    <string name="devices_empty_title">No devices yet</string>
+    <string name="devices_no_match">No devices match your search</string>
+    <string name="devices_no_lan_title">Not on a local network</string>
+    <string name="devices_no_lan_body">Connect to Wi-Fi or Ethernet to scan for devices. Mobile data has no local network to scan.</string>
+    <string name="devices_perm_title">Allow local network access</string>
+    <string name="devices_perm_body">Android 17 and newer require permission before an app can reach devices on your local network. Netalizer uses it only to find and test devices you choose to scan.</string>
+
+    <string name="device_identity">Identity</string>
+    <string name="device_network">Network</string>
+    <string name="device_hostname">Host name (DNS)</string>
+    <string name="device_mdns_name">Bonjour name</string>
+    <string name="device_netbios">NetBIOS name</string>
+    <string name="device_workgroup">Workgroup</string>
+    <string name="device_model">Model</string>
+    <string name="device_vendor">Vendor</string>
+    <string name="device_mac">MAC address</string>
+    <string name="device_ip">IP address</string>
+    <string name="device_response">Response time</string>
+    <string name="device_detected_by">Detected via</string>
+    <string name="device_open_ports">Open ports</string>
+    <string name="device_services">Services</string>
+    <string name="device_actions">Quick actions</string>
+    <string name="device_not_found">This device is no longer in the scan results.</string>
+    <string name="devices_report_label">Network devices</string>
+</resources>
